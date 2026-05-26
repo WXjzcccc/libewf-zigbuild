@@ -1,3 +1,13 @@
+# Build(Only on Windows)
+
+```bash
+zig build sync
+zig build --release=fast
+ls zig-out/bin/
+```
+
+[libewf](https://github.com/libyal/libewf)
+
 libewf is a library to access the Expert Witness Compression Format (EWF).
 
 Project information:
@@ -63,4 +73,3 @@ For more information see:
 
 * Project documentation: https://github.com/libyal/libewf/wiki/Home
 * How to build from source: https://github.com/libyal/libewf/wiki/Building
-
